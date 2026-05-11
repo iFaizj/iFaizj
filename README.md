@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Faiz
 
-<!--
-**iFaizj/iFaizj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Multimedia Student at University of Sharjah
 
-Here are some ideas to get you started:
+I enjoy building creative digital experiences through:
+- Web Development
+- Game Development
+- UI/UX Design
+- 3D Animation & Multimedia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies & Tools
+- HTML
+- CSS
+- JavaScript
+- PHP
+- SQL
+- C++
+- Java
+- Unity
+- 3ds Max
+
+## Current Projects
+- UOS Smart Navigation System
+- PHP Web Application
+- Unity 2D & 3D Games
+- Prompt Engineering Brand Project
+
+## Contact
+faiz.aljaberi05@gmail.com
